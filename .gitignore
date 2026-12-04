@@ -15,3 +15,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# 本机服务运行数据（SQLite）
+data/

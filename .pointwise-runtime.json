@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "start": ["python3", "-m", "swaprun.cli", "start"],
+  "verify": ["python3", "-m", "swaprun.cli", "verify"],
+  "demo": ["python3", "-m", "swaprun.cli", "demo"]
+}
